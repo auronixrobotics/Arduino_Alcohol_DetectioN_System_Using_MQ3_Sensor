@@ -1,0 +1,45 @@
+Components Used: 
+
+Arduino Uno
+MQ-3 Alcohol Sensor Module
+16x2 LCD Display with I2C module
+Red LED
+Green LED
+Buzzer
+220 Ohms Resistor
+
+Connections:
+
+I2C LCD Connections
+
+I2C LCD Pin	Arduino
+GND	         GND
+VCC	         5V
+SDA		 A4
+SCL		 A5
+
+MQ3		Arduino
+VCC		5V
+GND		GND
+A0		A0
+
+LEDs
+
+Green LED
+
+Positive 	 Pin 6
+Negative 	 GND (with resistor)
+
+Red LED
+
+Positive 	 Pin 7
+Negative 	 GND (with resistor)
+
+Buzzer
+
+Positive → Pin 8
+Negative → GND
+
+Library name:
+
+LiquidCrystal_I2C
